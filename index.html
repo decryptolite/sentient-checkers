@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sentient Checkers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="startScreen" class="start-screen">
+    <img src="vague.jpg" class="chicken" alt="Logo" />
+    <h1>Sentient Checkers by <a href="https://x.com/Oxvague_" target="_blank" rel="noopener">vague</a></h1>
+    <div class="btn-wrap">
+      <button id="startBtn" class="game-btn small">Start Game</button>
+    </div>
+  </div>
+  <div class="overlay" id="gameContainer" style="display:none;">
+    <div class="container">
+      <div class="board-wrap">
+        <div id="board" class="board" aria-label="Checkers board"></div>
+      </div>
+
+      <div class="hud">
+        <h2>Checkers</h2>
+        <p id="turnText">Turn: <strong id="turnPlayer">Sentient</strong></p>
+        <p id="status">Click a piece to see possible moves.</p>
+
+        <p>Sentient Captured: <strong id="SentientScore">0</strong></p>
+        <p>Dobby Captured: <strong id="DobbyScore">0</strong></p>
+
+        <div class="controls">
+          <button id="restartBtn" class="game-btn small">Restart</button>
+          <button id="flipBtn" class="game-btn small">Flip Board</button>
+        </div>
+        <hr />
+        <p style="font-size:13px">Rules: Sentient vs Dobby — capture pieces; reach the far side to king.</p>
+      </div>
+    </div>
+  </div>
+  <div id="endScreen" class="end-screen" style="display:none;">
+    <h2 id="winnerText">Winner</h2>
+    <div class="btn-wrap">
+      <button id="playAgainBtn" class="game-btn small">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
